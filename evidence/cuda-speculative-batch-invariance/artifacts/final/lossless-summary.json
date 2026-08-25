@@ -1,0 +1,26 @@
+﻿[
+    {
+        "arm":  "vanilla",
+        "token_sha256":  "097f6836b9c4435875c0d1a7fa21c3d224fc36929d137dc9a485645770b2c5e5",
+        "content_sha256":  "e5541da7ac243957b3ac2e0051139dd175f670821b568d7babc57c23494cd78f",
+        "tokens":  384,
+        "draft_n":  null,
+        "draft_n_accepted":  null,
+        "draft_p_min":  null,
+        "predicted_per_second":  88.0929193993489,
+        "elapsed_seconds":  4.474,
+        "matches_vanilla":  true
+    },
+    {
+        "arm":  "mtp-2",
+        "token_sha256":  "097f6836b9c4435875c0d1a7fa21c3d224fc36929d137dc9a485645770b2c5e5",
+        "content_sha256":  "e5541da7ac243957b3ac2e0051139dd175f670821b568d7babc57c23494cd78f",
+        "tokens":  384,
+        "draft_n":  400,
+        "draft_n_accepted":  183,
+        "draft_p_min":  0,
+        "predicted_per_second":  116.70168732967039,
+        "elapsed_seconds":  3.416,
+        "matches_vanilla":  true
+    }
+]

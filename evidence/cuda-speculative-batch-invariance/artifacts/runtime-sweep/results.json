@@ -1,0 +1,317 @@
+﻿[
+    {
+        "round":  1,
+        "arm":  "baseline",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  134.83119170003124,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  1,
+        "arm":  "ubatch-512",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  137.4403229093999,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  1,
+        "arm":  "ubatch-2048",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  134.62034601998286,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  1,
+        "arm":  "cpu-draft-sampling",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  133.00883345349274,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  1,
+        "arm":  "cuda-graphs-off",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  94.88954163644077,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  1,
+        "arm":  "threads-16",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  136.25083244633922,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  1,
+        "arm":  "high-priority-poll",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  134.774588620802,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  2,
+        "arm":  "high-priority-poll",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  133.98668459219596,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  2,
+        "arm":  "threads-16",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  136.07675439531468,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  2,
+        "arm":  "cuda-graphs-off",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  94.54479028583137,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  2,
+        "arm":  "cpu-draft-sampling",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  132.2203350042117,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  2,
+        "arm":  "ubatch-2048",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  135.9629442402831,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  2,
+        "arm":  "ubatch-512",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  134.2485132765821,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  2,
+        "arm":  "baseline",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  135.95855216566355,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  3,
+        "arm":  "baseline",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  134.79901748058174,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  3,
+        "arm":  "ubatch-512",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  136.294906591727,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  3,
+        "arm":  "ubatch-2048",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  135.14796231806633,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  3,
+        "arm":  "cpu-draft-sampling",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  132.61873878540626,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  3,
+        "arm":  "cuda-graphs-off",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  94.90844680220485,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  3,
+        "arm":  "threads-16",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  134.43525784015543,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  3,
+        "arm":  "high-priority-poll",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  135.771116130743,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  4,
+        "arm":  "high-priority-poll",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  134.61121434428347,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  4,
+        "arm":  "threads-16",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  136.3770215756994,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  4,
+        "arm":  "cuda-graphs-off",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  94.2684766214178,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  4,
+        "arm":  "cpu-draft-sampling",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  130.46394409194198,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  4,
+        "arm":  "ubatch-2048",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  136.08565081630073,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  4,
+        "arm":  "ubatch-512",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  136.7035944835995,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  4,
+        "arm":  "baseline",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  136.6095854986963,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  5,
+        "arm":  "baseline",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  135.37285678788842,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  5,
+        "arm":  "ubatch-512",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  133.62495904900894,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  5,
+        "arm":  "ubatch-2048",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  135.9797429237278,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  5,
+        "arm":  "cpu-draft-sampling",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  130.2557604164647,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  5,
+        "arm":  "cuda-graphs-off",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  95.2411977115256,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  5,
+        "arm":  "threads-16",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  134.17956378679253,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    },
+    {
+        "round":  5,
+        "arm":  "high-priority-poll",
+        "token_sha256":  "376eba6e66230dc141a16a55a4f7dfcb729072d7029feceae30dc9b8a6e76a50",
+        "tokens":  384,
+        "predicted_per_second":  135.91054743916848,
+        "draft_n":  338,
+        "draft_n_accepted":  213
+    }
+]

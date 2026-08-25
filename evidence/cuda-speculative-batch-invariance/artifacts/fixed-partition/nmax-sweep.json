@@ -1,0 +1,110 @@
+﻿[
+    {
+        "arm":  "vanilla",
+        "token_sha256":  "097f6836b9c4435875c0d1a7fa21c3d224fc36929d137dc9a485645770b2c5e5",
+        "content_sha256":  "e5541da7ac243957b3ac2e0051139dd175f670821b568d7babc57c23494cd78f",
+        "tokens":  384,
+        "draft_n":  null,
+        "draft_n_accepted":  null,
+        "draft_p_min":  null,
+        "predicted_per_second":  88.08208054013863,
+        "elapsed_seconds":  4.466,
+        "matches_vanilla":  true
+    },
+    {
+        "arm":  "mtp-1",
+        "token_sha256":  "097f6836b9c4435875c0d1a7fa21c3d224fc36929d137dc9a485645770b2c5e5",
+        "content_sha256":  "e5541da7ac243957b3ac2e0051139dd175f670821b568d7babc57c23494cd78f",
+        "tokens":  384,
+        "draft_n":  235,
+        "draft_n_accepted":  147,
+        "draft_p_min":  0,
+        "predicted_per_second":  109.64193463336797,
+        "elapsed_seconds":  3.639,
+        "matches_vanilla":  true
+    },
+    {
+        "arm":  "mtp-2",
+        "token_sha256":  "097f6836b9c4435875c0d1a7fa21c3d224fc36929d137dc9a485645770b2c5e5",
+        "content_sha256":  "e5541da7ac243957b3ac2e0051139dd175f670821b568d7babc57c23494cd78f",
+        "tokens":  384,
+        "draft_n":  400,
+        "draft_n_accepted":  183,
+        "draft_p_min":  0,
+        "predicted_per_second":  116.5659015824658,
+        "elapsed_seconds":  3.419,
+        "matches_vanilla":  true
+    },
+    {
+        "arm":  "mtp-3",
+        "token_sha256":  "097f6836b9c4435875c0d1a7fa21c3d224fc36929d137dc9a485645770b2c5e5",
+        "content_sha256":  "e5541da7ac243957b3ac2e0051139dd175f670821b568d7babc57c23494cd78f",
+        "tokens":  384,
+        "draft_n":  569,
+        "draft_n_accepted":  193,
+        "draft_p_min":  0,
+        "predicted_per_second":  106.80131998623574,
+        "elapsed_seconds":  3.727,
+        "matches_vanilla":  true
+    },
+    {
+        "arm":  "mtp-4",
+        "token_sha256":  "dd5c5951067c6c47c93ecae03172bd1ae8f9c58285e56f398a1e95d61ac4d50f",
+        "content_sha256":  "0baf8c7d0a4ef6ca98ef1801b19145fbebfb8dcdd2df7716cea196eb4b171338",
+        "tokens":  384,
+        "draft_n":  741,
+        "draft_n_accepted":  197,
+        "draft_p_min":  0,
+        "predicted_per_second":  96.61828436703544,
+        "elapsed_seconds":  4.099,
+        "matches_vanilla":  false
+    },
+    {
+        "arm":  "mtp-5",
+        "token_sha256":  "5fcecd6c2f0d058182c813fb66dfe1a942fd70dc97f5581322267e0b380ffad9",
+        "content_sha256":  "2325151d55e0aefa7619ba3d0b57e9db24a742e817e13958dfefaf0b9443ac9b",
+        "tokens":  384,
+        "draft_n":  897,
+        "draft_n_accepted":  203,
+        "draft_p_min":  0,
+        "predicted_per_second":  97.79356773659978,
+        "elapsed_seconds":  4.053,
+        "matches_vanilla":  false
+    },
+    {
+        "arm":  "mtp-6",
+        "token_sha256":  "5fcecd6c2f0d058182c813fb66dfe1a942fd70dc97f5581322267e0b380ffad9",
+        "content_sha256":  "2325151d55e0aefa7619ba3d0b57e9db24a742e817e13958dfefaf0b9443ac9b",
+        "tokens":  384,
+        "draft_n":  1075,
+        "draft_n_accepted":  203,
+        "draft_p_min":  0,
+        "predicted_per_second":  89.29462376421371,
+        "elapsed_seconds":  4.425,
+        "matches_vanilla":  false
+    },
+    {
+        "arm":  "mtp-7",
+        "token_sha256":  "b15752585a925d511d5efa7a16fd614e2cb4ff191bfddfc525b2dee2006dd47d",
+        "content_sha256":  "4a35f6f3f58ef12784576f40d6bd1cebe2136cc1b311897a99364dd94595f3ed",
+        "tokens":  384,
+        "draft_n":  1085,
+        "draft_n_accepted":  225,
+        "draft_p_min":  0,
+        "predicted_per_second":  92.91042513190612,
+        "elapsed_seconds":  4.261,
+        "matches_vanilla":  false
+    },
+    {
+        "arm":  "mtp-8",
+        "token_sha256":  "1de1ece35cdd6a4e3975af8e5b9abffa5b244046587a567c0217b780ee6dc24d",
+        "content_sha256":  "8145bee58ad90df494e3b6c8e48213d2c56636ae8152233a331789abc0c1d447",
+        "tokens":  384,
+        "draft_n":  1342,
+        "draft_n_accepted":  213,
+        "draft_p_min":  0,
+        "predicted_per_second":  80.22222603900349,
+        "elapsed_seconds":  4.918,
+        "matches_vanilla":  false
+    }
+]

@@ -1,0 +1,21 @@
+﻿{
+    "matches":  true,
+    "vanilla":  {
+                    "arm":  "vanilla",
+                    "prompt_tokens":  98304,
+                    "token_sha256":  "9ab120d44e60493d1ec1a27074e28ff8d0bafec320b45f5e4784aa3a839ad601",
+                    "content_sha256":  "bd8976553a2f63f1e488f87a151fafdd2c1800d76747d568a49a2e5ab9ff5bd7",
+                    "tokens":  8,
+                    "prompt_per_second":  2407.2101114578636,
+                    "predicted_per_second":  25.47631612468837
+                },
+    "mtp":  {
+                "arm":  "mtp-2",
+                "prompt_tokens":  98304,
+                "token_sha256":  "9ab120d44e60493d1ec1a27074e28ff8d0bafec320b45f5e4784aa3a839ad601",
+                "content_sha256":  "bd8976553a2f63f1e488f87a151fafdd2c1800d76747d568a49a2e5ab9ff5bd7",
+                "tokens":  8,
+                "prompt_per_second":  2228.3826043890735,
+                "predicted_per_second":  42.881909347643635
+            }
+}
